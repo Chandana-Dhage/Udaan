@@ -1,0 +1,367 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    overflow-x: hidden;
+}
+nav{
+    height: 70px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color:white;
+    border-bottom: 1px solid rgb(228, 232, 231);
+}
+#info{
+    height: 70px;
+    width: 350px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size:20px;
+    font-weight:550px;
+}
+#login{
+    height: 40px;
+    width: 80px;
+    background-color: white;
+    color: red;
+    font-weight: bold;
+    border-color:  red;
+    border-radius: 5px;
+}
+#srchdiv{
+    height: 40px;
+    width: 240px;
+    background-color: rgb(228, 232, 231);
+    justify-content: space-evenly;
+    display: flex;
+    align-items: center;
+}
+#search{
+    height: 40px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(228, 232, 231);
+}
+#srchicon{
+    height: 26px;
+    width: 26px;
+    border-radius: 50%;
+}
+main{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url("back1.png");
+    background-repeat: no-repeat ;
+    background-size: 96% 94%;
+}
+#name{
+   height: 140px;
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    font-size: 30px;
+
+}
+#regis{
+    margin-top: 65px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#regist{
+    background-color: red;
+    color:white;
+    height: 60px;
+    width: 170px; 
+    border-radius: 10px;
+    font-size: 15px;
+    border:none;
+}
+#regist:hover{
+    background-color: rgb(212, 5, 5);
+    cursor: pointer;
+}
+#heading{
+    text-align: center;
+}
+#categories{
+    /* margin: auto; */
+    height: 100vh;
+    width: 100vw;
+}
+.classgrid{
+    height: 100px;
+    /* width:350px; */
+    width: 380px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.arrow{
+    display: none;
+}
+#category_con{
+    margin: auto;
+    margin-top: 50px;
+   height: 100%;
+   align-items: center;
+    justify-content:space-evenly;
+    display: grid;
+    grid-template-columns: 25% 25% 25%;
+   gap: 20px;
+}
+.prohead{
+    font-family: "Yu Gothic UI";
+    font-weight: 700;
+    font-size: 22px;
+}
+.prodetails{
+    padding-top: 5px;
+    font-size: 15px;
+    color: rgb(53, 48, 48);
+}
+.classgrid:hover {
+    background-color: rgb(228, 232, 231);
+}
+#trade {
+    display: flex;justify-content: space-evenly;
+    position: relative;
+}
+#border{
+    width: 169px;
+    border-bottom: 3px dashed black;
+    position: absolute;
+    top: 150px;
+    left: 440px;
+}
+#border1{
+    width: 173px;
+    border-bottom: 3px dashed black;
+    position: absolute;
+    top: 150px;
+    right: 452px;
+}
+.steps{
+    text-align: center;
+}
+#main3{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(245, 213, 219, 0.3);
+    justify-content: space-evenly;
+    display: flex;
+    margin-top: 80px;
+}
+#section1{
+    width: 37%;
+    height: 100vh;
+}
+#section2{
+    width: 28%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+#section3{
+    width: 23%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+#heads{
+    width: 80%;
+    height: 230px;
+    justify-content: space-around;
+    display: flex;
+    flex-direction: column;
+}
+.info{
+    margin-left: 20px;
+}
+#main4{
+    height: 480px;
+    width: 100vw;
+    background-color: rgb(245, 61, 61);
+}
+#busi{
+    color:white;
+    height: 150px;
+    font-size: 50px;
+    display: flex;justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI';
+    }
+#num{
+    display: flex;
+    height: 200px;
+    color: white;
+    justify-content: space-around;
+    align-items: center;
+}
+.deg h3{
+    font-size: 50px;
+    }
+.deg,#deg p{
+    font-size: 24px;
+    text-align: center;
+}
+#deg h3{
+    font-size: 90px;
+}
+#registing{
+    background-color:white;
+    color:red;
+    height: 60px;
+    width: 200px; 
+    border-radius: 10px;
+    font-size: 17px;
+    border:none;
+}
+#main5{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-evenly;
+}
+#sect1{
+    /* background-color: rgb(202, 202, 225); */
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.animi{
+    margin-left: 20px;
+}
+.animi p{
+    height: 40px;
+    font-size: 16px;
+    color: rgb(53, 48, 48);
+    display: none;
+}
+.animi h3{
+
+    font-size: 25px;
+    font-family: 'Segoe UI';
+    font-weight: 600;
+}
+.animi:hover p,.animi:hover h3{
+    display: block;
+    cursor: pointer;
+    background-color: rgb(228, 232, 231);
+    height: 40px;
+}
+#ahead{
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.animi:hover h3{
+    color: red;
+    font-size: 28px;
+}
+#sect2{
+    width: 50%;
+}
+#imo{
+    width: 150px;
+    display: flex;
+    justify-content: space-around;
+}
+#main6{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(160, 196, 220,0.3);
+}
+.logo-con img{
+    height: 100px;
+    margin: 0 20px;
+}
+.logo-con{
+    white-space: nowrap;
+    animation: 30s movee infinite linear;
+}
+.logos{
+    padding: 60px 0;
+}
+@keyframes movee {
+    from{
+        transform: translateX(0%);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+#main7{
+    height: 300px;
+    width: 100vw;
+    background-color: rgb(245, 61, 61);
+}
+.down{
+    width: 90%;
+    height: 60%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#main7 #names{
+    display: flex;
+     flex-direction: column; 
+     justify-content: space-evenly;
+     height: 200px;
+}
+#last{
+    width: 100vw;
+    height:50vh;
+    background-color: rgb(26, 26, 26);
+}
+#last-con{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+#last-con img{
+    margin-top: 80px;
+}
+.divi{
+    margin-top: 50px;
+    /* background-color: blueviolet; */
+    display: flex;
+   width: 85%;
+    justify-content: space-evenly;
+}
+#last-con p{
+    color: white;
+   font-size: 20px;
+}
+.mini{
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.para{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
